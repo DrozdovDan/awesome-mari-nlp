@@ -16,7 +16,7 @@
 
 - [Tatoeba](https://tatoeba.org/en/downloads) corpus of parallel sentences, 3869 pairs for Meadow Mari and Russian, 72 sentences for Hill Mari and Russian.
 
-- [Wiki-dumps](https://commonvoice.mozilla.org/en/datasets) hours of Meadow and Hill Mari audio with transcriptions.
+- Сommon voice: hours of [Meadow](https://datacollective.mozillafoundation.org/datasets/cmj8u3pg200gtnxxbojmd9bcu) and [Hill](https://datacollective.mozillafoundation.org/datasets/cmj8u3ph200hhnxxbhlv7engo) Mari audio with transcriptions.
 
 #### Dictionaries
 
