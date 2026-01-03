@@ -60,9 +60,9 @@
 
 - [Apertium](https://github.com/apertium/apertium-mrj-mhr) morphological analysis and generation, PoS-tagging.
 
-<a name="articles"></a>
+<a name="papers"></a>
 
-## Articles
+## Papers
 
 - [An Open Online Dictionary for Endangered Uralic Languages](https://elex.link/elex2019/wp-content/uploads/2019/09/eLex_2019_46.pdf) Mika Hämäläinen, Jack Rueter, Department of Digital Humanities, University of Helsinki.
 
